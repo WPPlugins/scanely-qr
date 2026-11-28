@@ -39,7 +39,7 @@ A free account adds dynamic QR codes: change where a printed code leads and see 
 
 == Installation ==
 
-1. Install the ZIP in Plugins > Add Plugin, or upload the scanely-qr folder, and activate Scanely QR.
+1. In WordPress, open Plugins > Add Plugin, search for "Scanely QR", then install and activate it. You can also upload the plugin ZIP there with Upload Plugin.
 2. Open Scanely > Get started.
 3. Connect a free Scanely account, or continue without one.
 4. Choose QR code for a page, product or link, or Order QR codes for your customers if you run WooCommerce.
