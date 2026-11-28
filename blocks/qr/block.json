@@ -1,0 +1,22 @@
+{
+  "apiVersion": 3,
+  "name": "scanely/qr",
+  "version": "1.0.0",
+  "title": "Scanely QR",
+  "category": "widgets",
+  "icon": "qrcode",
+  "description": "Add a QR for this page, a URL, PDF or saved Scanely code.",
+  "textdomain": "scanely-qr",
+  "usesContext": ["postId", "postType"],
+  "supports": { "html": false },
+  "attributes": {
+    "source": { "type": "string", "default": "current" },
+    "sourceId": { "type": "number", "default": 0 },
+    "url": { "type": "string", "default": "" },
+    "id": { "type": "number", "default": 0 },
+    "size": { "type": "number", "default": 256 },
+    "fg": { "type": "string", "default": "#171717" },
+    "bg": { "type": "string", "default": "#ffffff" },
+    "text": { "type": "string", "default": "" }
+  }
+}
